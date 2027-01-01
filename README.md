@@ -1,84 +1,46 @@
-<div align="center">
+<picture>
+  <source media="(max-width: 920px)" srcset="./assets/akila-mobile.svg">
+  <img src="./assets/akila.svg" width="100%" alt="Akila Udara — Software engineering and applied ML research. The chart shows 28 simulated paths from CryptoRisk Lab.">
+</picture>
 
-<a href="#"><img src="./assets/header-banner.png" alt="Profile Header" width="100%"/></a>
+[Email](mailto:akilaudara.p@gmail.com) · [LinkedIn](https://www.linkedin.com/in/akila-udara-3943a0363/) · [CryptoRisk Lab](https://it23372726.github.io/cryptorisk-lab/)
 
-<h1>Akila Udara</h1>
-<h3>CS Undergraduate @ SLIIT · Backend-leaning Full-Stack · DevOps Basics</h3>
+I’m a **Computer Science undergraduate at SLIIT** in Sri Lanka. I build full-stack applications and study multi-task learning for financial time series.
 
-<a href="mailto:akilaudara.p@gmail.com">
-  <img alt="Email" src="https://img.shields.io/badge/Email-akilaudara.p%40gmail.com-0e75b6?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<img alt="Views" src="https://komarev.com/ghpvc/?username=it23372726&label=Views&color=0e75b6&style=for-the-badge" />
-<a href="#">
-  <img alt="Resume" src="https://img.shields.io/badge/Resume-PDF-4CAF50?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" />
-</a>
-<a href="#">
-  <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="#">
-  <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Visit-111?style=for-the-badge&logo=githubpages&logoColor=white" />
-</a>
+## Software engineering
 
-</div>
+I built these tools during my internship at the **North Western Provincial Council**.
 
-## Contact
-- Email: [akilaudara.p@gmail.com](mailto:akilaudara.p@gmail.com)
-- LinkedIn: 
-- Portfolio: 
+**[HR and staffing system](https://github.com/it23372726/NWP-Eng-Dep-HR-Cadre-management-System)** &nbsp; `Java` `Spring Boot` `React` `MySQL`<br>A transfer in July shouldn’t change a staffing report for June. I built a [history service](https://github.com/it23372726/NWP-Eng-Dep-HR-Cadre-management-System/blob/main/hrms/src/main/java/com/nwpengdep/hrms/service/report/CadreHistoricalStateService.java) that reconstructs staffing on a given date from appointments, promotions and transfers.
 
-## About me
-I like building clean REST APIs, wiring them to simple UIs, and automating the boring parts with CI/CD. I’m most comfortable in .NET and Spring Boot, deploy to Azure when I can, and keep code readable and testable.
+**[Public services chatbot](https://github.com/it23372726/nwp-gov)** &nbsp; `PHP` `JavaScript`<br>I developed the chatbot and wrote its [knowledge base](https://github.com/it23372726/nwp-gov/blob/main/chatbot-knowledge.php). Residents can browse **126 topics across 14 departments** in Sinhala, Tamil and English.
 
-## What I do
-- REST APIs with JWT/session auth, role-based access, and a clear controller → service → repository split  
-- Frontend wiring for React (routing, forms, basic state)  
-- DevOps basics: Docker, GitHub Actions, environment secrets, Azure App Service  
-- Agile: short sprints, straightforward test plans, and E2E checks when it matters
+**Procurement reports** &nbsp; `Spring Boot` `React`<br>I built an editor that keeps reusable templates separate from each evaluation’s bids, prices and decisions.
 
-## Tech stack
-<div align="center">
-  <img src="https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=white&style=for-the-badge" alt=".NET"/>
-  <img src="https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white&style=for-the-badge" alt="C#"/>
-  <img src="https://img.shields.io/badge/Java-007396?logo=openjdk&logoColor=white&style=for-the-badge" alt="Java"/>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?logo=springboot&logoColor=white&style=for-the-badge" alt="Spring Boot"/>
-  <img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB&style=for-the-badge" alt="React"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white&style=for-the-badge" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/Azure-0E75B6?logo=microsoftazure&logoColor=white&style=for-the-badge" alt="Azure"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=for-the-badge" alt="Docker"/>
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white&style=for-the-badge" alt="GitHub Actions"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white&style=for-the-badge" alt="Postman"/>
-</div>
+**GIS deployment** &nbsp; `OpenShift` `GeoServer` `PostGIS`<br>I deployed GeoServer and set up shared storage so the uploader and map server could use the same raster files.
 
-### Skills at a glance
-| Area | Focus | Highlights / Tools |
-|---|---|---|
-| **Backend APIs** | REST design, DTOs, validation | ASP.NET Web API, Spring MVC, FluentValidation/Jakarta Validation |
-| **Auth & Security** | Sessions/JWT, RBAC | ASP.NET Identity (claims), custom filters, Spring Security |
-| **Data Layer** | ORM & migrations | EF Core, JPA/Hibernate, Flyway |
-| **Frontend** | Wiring & SPA basics | React + Vite, React Router, Tailwind |
-| **Testing** | Unit, integration, E2E | xUnit/NUnit, JUnit, Selenium, Postman |
-| **DevOps** | CI/CD, containers, envs | Docker, GitHub Actions, Azure App Service |
+## Applied ML research
 
-## Projects
-- **SkillLink – Peer-to-Peer Learning**  
-  ASP.NET Web API · React · MySQL · JWT · Docker  
-  https://github.com/it23372726/SkillLink
+**When does learning one task make a model worse at another?**
 
-- **FitLife Hub – Diet & Workout**  
-  Spring Boot · Thymeleaf · MySQL · Sessions  
-  https://github.com/it23372726/FitLifeHub
+My final-year research explores **negative transfer** across three rule-based Bitcoin trading strategies. For example, does learning from trend-following trades help a model estimate how a reversal trade will turn out?
 
-- **ML Mini-Projects**  
-  Python · scikit-learn · notebooks  
-  https://github.com/it23372726/ml-labs
+I built a [market replay tool](https://github.com/it23372726/Research_POC/tree/experiment/smc-structure) in Python and TypeScript to reconstruct the data available at each decision. I train logistic regression and decision tree models on earlier periods and test them on later ones.
 
-## Stats
-<div align="center">
-  <img alt="Stats" src="https://github-readme-stats.vercel.app/api?username=it23372726&show_icons=true&include_all_commits=true&hide_border=false&theme=gotham&cache_seconds=14400&v=1" height="165" />
-  <img alt="Top Langs" src="https://github-readme-stats.vercel.app/api/top-langs/?username=it23372726&layout=compact&langs_count=8&hide_border=false&theme=gotham&cache_seconds=14400&v=1" height="165" />
-  <img alt="Streak" src="https://streak-stats.demolab.com?user=it23372726&theme=gotham&hide_border=false&date_format=M%20j%5B%2C%20Y%5D&v=1" height="165" />
-</div>
+[What staffing reports and market replay have in common](notes/time.md)
 
-<p align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph"/>
-</p>
+### [CryptoRisk Lab](https://github.com/it23372726/cryptorisk-lab)
+
+My Monte Carlo dashboard compares five models of Bitcoin downside risk. The banner shows 28 paths from its Markov simulation.
+
+In a [2026 retrospective test](https://github.com/it23372726/cryptorisk-lab/blob/main/research/phase3_2026/results/FINDINGS.md), neither GARCH nor adaptive GBM significantly improved on the constant-volatility baseline when estimating the chance of a 10% or greater loss over 30 days.
+
+[Run the simulation](https://it23372726.github.io/cryptorisk-lab/#simulation) · [Explore the backtest](https://it23372726.github.io/cryptorisk-lab/#validation) · [Read the notebook](https://github.com/it23372726/cryptorisk-lab/blob/main/notebook/cryptorisk-lab.ipynb)
+
+## More projects
+
+- **[SkillLink](https://github.com/it23372726/SkillLink)** · Peer tutoring and session scheduling with ASP.NET Core and React.
+- **[Momentum](https://github.com/it23372726/Momentum)** · A Kotlin and Firebase app for tracking irregular income and savings goals.
+- **[FormLang](https://github.com/it23372726/Formlang/tree/main/formlang_project)** · A small language that compiles form definitions into HTML using Flex and Bison.
+
+I also use Python in Blender to build cities and animate traffic and characters.

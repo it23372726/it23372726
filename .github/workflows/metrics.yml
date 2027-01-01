@@ -1,7 +1,5 @@
 name: metrics
 on:
-  schedule:
-    - cron: "0 17 * * 1,4"   # twice a week
   workflow_dispatch: {}
 
 # allow the action to commit the generated SVG
